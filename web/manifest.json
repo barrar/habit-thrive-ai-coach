@@ -1,0 +1,35 @@
+{
+    "name": "Habit Thrive AI Coach",
+    "short_name": "Habit Thrive",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F8F3E7",
+    "theme_color": "#2A9D8F",
+    "description": "A local-first AI coaching app for habits, reminders, check-ins, and personal reflection.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
